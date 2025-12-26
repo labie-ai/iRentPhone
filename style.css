@@ -1,0 +1,62 @@
+.profil-toko {
+  background: #b6c3cb;
+  padding: 2rem;
+  margin-top: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.profil-kiri h2 {
+  font-size: 1.8rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+.profil-kiri p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.fitur-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.fitur {
+  display: flex;
+  background: rgb(255, 255, 255);
+  padding: 1rem;
+  border-radius: 5px;
+  box-shadow: 0 1px 5px rgba(154, 139, 139, 0.05);
+  align-items: flex-start;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fitur:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  background: #e6f4ff;
+}
+
+.fitur span {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.fitur h4 {
+  margin: 0;
+  color:  #555;
+  font-size: 1.1rem;
+}
+
+.fitur p {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
